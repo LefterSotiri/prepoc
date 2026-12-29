@@ -2,8 +2,10 @@ import argparse
 import pandas
 from pathlib import Path
 
+from utilities import data_description, download_dataset, encoding_cat_data, feature_scaling, handling_null_values
+
 """Helper functions"""
-from helpers import data_description, handling_null_values, encoding_cat_data, feature_scaling, display_menu, download_dataset
+from helpers import display_menu
 """End of helper functions"""
 
 
